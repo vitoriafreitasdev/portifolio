@@ -13,7 +13,7 @@ const AboutMe = () => {
       <header className="aboutme-header">
         <h1 className="aboutme-title">Mais Sobre Mim</h1>
         <p className="aboutme-intro">
-          Desenvolvedora Front-End apaixonada por criar soluções inovadoras. 
+          Desenvolvedora empenhada em criar e aprender novas tecnologias. 
           Abaixo você encontra uma seleção dos meus projetos pessoais, onde aplico 
           e evoluo minhas habilidades constantemente.
         </p>
