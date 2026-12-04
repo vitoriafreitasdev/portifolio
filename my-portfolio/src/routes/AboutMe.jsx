@@ -129,18 +129,20 @@ const AboutMe = () => {
               <span>TypeScript</span>
               <span>HTML5</span>
               <span>CSS3</span>
-              <span>Redux</span>
             </div>
           </div>
           
           <div className="skill-category">
             <h3>Back-end</h3>
             <div className="skills-list">
+              <span>C#</span>
+              <span>.NET</span>
+              <span>SQLServer</span>
+              <span>PostgreSQL</span>
               <span>Node.js</span>
               <span>Express</span>
               <span>MongoDB</span>
               <span>RESTful APIs</span>
-              <span>JWT</span>
             </div>
           </div>
           
@@ -149,8 +151,8 @@ const AboutMe = () => {
             <div className="skills-list">
               <span>Git</span>
               <span>GitHub</span>
-              <span>Vercel</span>
-              <span>Cloudinary</span>
+              <span>OpenCode</span>
+              <span>Visual Studio</span>
               <span>VS Code</span>
             </div>
           </div>
