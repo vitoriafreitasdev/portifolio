@@ -8,7 +8,7 @@ const Home = () => {
   return (
     <div className='main-container'>
       <div className='introduction-div'>
-        <h1>Futura desenvolvedora</h1> 
+        <h1>Desenvolvedora</h1> 
         <p className="aboutme-p">
           Olá, me chamo Vitória Freitas tenho 23 anos e estou em busca de construir uma excelente carreira na área da computação.
         </p>    

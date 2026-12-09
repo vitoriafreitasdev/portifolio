@@ -14,7 +14,7 @@ const useAboutMe = () => {
         id: 1,
         title: "Site para Eventos Acadêmicos",
         description: "Site para amostragem de eventos acadêmicos, podendo adicionar comentários, realizar cadastro, login, contendo página do usuário (para postagem, edição ou deletagem de eventos próprios) e emissão do certificado de ida ao evento.",
-        technologies: ["React", "TypeScript", "Redux", "Redux Tookit", "TypeScript", "Downloadjs", "Html2canvas", "C# ASP.NET", "Bcrypt", "JwtBearer", "EntityFrameworkCore", "SQL Server"],
+        technologies: ["C# ASP.NET", "Bcrypt", "JwtBearer", "EntityFrameworkCore", "SQL Server", "React", "TypeScript", "Redux", "Redux Toolkit", "Downloadjs", "Html2canvas"],
         repo: {
           link: "https://github.com/vitoriafreitasdev/projeto_eventos_academicos_react_ts",
           desc: "Ver código do Front-End"
